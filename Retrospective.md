@@ -1,4 +1,4 @@
-# Iteration plan
+# Retrospectives
 This page contains links to all retrospectives created during the iterative development cycle of A+ management
 
 [[Iteration 1 retrospective]] 
