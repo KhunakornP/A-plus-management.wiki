@@ -29,7 +29,7 @@ def Add_task(task):
     # business logic
     return
 ```
-## code checking tools
+## Code checking tools
 Use flake8 with flake8-docstrings for code checking \
 Use mypy for static type checking
 
