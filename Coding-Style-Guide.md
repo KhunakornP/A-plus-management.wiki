@@ -2,12 +2,12 @@
 Use the PEP-8 standard as a baseline.
 
 ## Naming convention
-Use camelCase for function and method names
-Use snake_case for local variables
+Use camelCase for function and method names \
+Use snake_case for local variables \
 Use ALL_CAPS for global variables
 
 ## handling exceptions
-Always log exceptions in a log file.
+Always log exceptions in a log file. \
 Write some logic to redirect or handle the exception. Do not just return a message.
 
 ## When to raise an exception
@@ -30,7 +30,7 @@ def Add_task(task):
     return
 ```
 ## code checking tools
-Use flake8 with flake8-docstrings for code checking
+Use flake8 with flake8-docstrings for code checking \
 Use mypy for static type checking
 
 ## Docstrings
