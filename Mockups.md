@@ -1,4 +1,4 @@
-Calendar Page (Main Page)
+## Calendar Page (Main Page)
 ![Calendar Page](https://files.catbox.moe/8tort2.png)
 
 ## Task Board Page
