@@ -1,7 +1,15 @@
 # A+ management requirements
 
 ## Functional requirements
-To be added (before 3rd Oct 2024)
+1. Task Board is divided into three stages: Todo, In progress and Finished And users can move tasks between those stages.
+2. A user should be able to add and remove tasks via the Task Board page.
+3. In addition to moving tasks between stages, the user should be able to edit the Description, Materials, Start Date, End Date and Time Estimate of his or her tasks.
+4. A user should be able to group tasks into task groups.
+5. A user should be able to view burndown charts of task groups or tasks in a task board.
+6. Tasks that has been added can be view from the Calendar page by clicking on a specific date.
+7. A user can calculate the university admission score from the A-Level Calculator page.
 
 ## Nonfunctional requirements
-To be added (before 3rd Oct 2024)
+- Written in Python
+- Use the Django web framework
+- Use [Bootstrap](https://getbootstrap.com/) as a front-end toolkit
