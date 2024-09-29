@@ -1,5 +1,7 @@
 # A+ management requirements
-
+Author: Khunakorn K.
+Co-Authors: Phasin S., Rattapoom P.
+Revised: 29 September 2024
 ## Functional requirements
 1. Task Board is divided into three stages: Todo, In progress and Finished And users can move tasks between those stages.
 2. A user should be able to add and remove tasks via the Task Board page.
