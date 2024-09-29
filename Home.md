@@ -20,3 +20,5 @@ Important project documents include:
 - [Summary](../wiki/Retrospective) of Retrospectives
 - Software [design documents](../wiki/Design%20documents)
 - [Style guide](../wiki/Coding%20Style%20Guide) for practices used during development
+- [[User stories]]
+- [[Use cases]]
