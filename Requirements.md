@@ -1,5 +1,5 @@
 # A+ management requirements
-Author: Khunakorn K.
+Author: Khunakorn K. <br>
 Co-Authors: Phasin S., Rattapoom P.
 Revised: 29 September 2024
 ## Functional requirements
