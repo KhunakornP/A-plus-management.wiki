@@ -10,6 +10,7 @@ A retrospective of the iteration will also be conducted at the end of each itera
 ## Technology and Tools
 - Github wiki for use as an Information hub
 - Github Project for backlog, task planning, and iteration task boards.
+- Discord for communicating and conducting retrospectives.
 
 ## Timeline
 to be added
