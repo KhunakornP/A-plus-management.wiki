@@ -4,11 +4,11 @@ The project will produce a web application for students who are in need of time 
 the requirements as specified in [[Requirements]]. The application will be portable and can be run on any operating system.
 
 ## Development Process
-Development will use an iterative process. Each iteration has a length of 1 week and starts on Monday and ends on Sunday at 18:00. \
-At the start of an iteration, the team will have a meeting and discuss about the work to be done in the iteration. \
-Additionally, brief 5-10 minutes daily meetings will be conducted around 8pm to report issues and progress. \
+The development will use an iterative and incremental process. Each iteration has a length of 1 week and starts on Monday and ends on Sunday at 18:00. \
+At the start of an iteration, the team will have a meeting and discuss the work to be done in the iteration. \
+Additionally, brief 5-10 minutes daily meetings will be conducted around 8 pm to report issues and progress. \
 A retrospective of the iteration will also be conducted at the end of each iteration. \
-Code developed will follow the guideline as described in [[Coding Style Guide]]
+The code developed will follow the guideline as described in [[Coding Style Guide]]
 
 ## Workflow
 
@@ -20,11 +20,11 @@ Each iteration starts on Monday and ends on Sunday.
 - Major work for the iteration is defined and recorded in the Iteration Plan.
 - The application design is reviewed and revised (if needed) for new features to be added. 
 - The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
-- Tasks are defined and written in the Project Backlog on Github.
-- Defects and other issues are recorded in a Github *Issue Tracker*.
+- Tasks are defined and written in the Project Backlog on GitHub.
+- Defects and other issues are recorded in a GitHub *Issue Tracker*.
 
 ## Technology and Tools
-- Github wiki for use as an Information hub
+- GitHub wiki for use as an Information hub
 - Github Project for backlog, task planning, and iteration task boards.
 - Discord for communicating and conducting retrospectives.
 - PyCharm and VS Code IDE for coding.
@@ -34,6 +34,6 @@ Each iteration starts on Monday and ends on Sunday.
 |Iteration|Work and features|
 |:-------:|-----------------|
 |1|A domain diagram of the app is created and added to the wiki|
-||App can display a task board which shows tasks|
+||The app can display a task board which shows tasks|
 ||Tasks can be created by the user|
 
