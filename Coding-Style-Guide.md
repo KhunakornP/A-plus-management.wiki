@@ -1,10 +1,26 @@
 ## Coding standard
-Use the PEP-8 standard as a baseline.
+Use [Black coding style](https://black.readthedocs.io/en/stable/)
 
 ## Naming convention
-Use camelCase for function and method names \
-Use snake_case for local variables \
-Use ALL_CAPS for global variables
+- Use camelCase for function and method names \
+- Use snake_case for local variables \
+- Use ALL_CAPS for global variables
+
+## Docstrings
+Use ISP's special sphinx-style docstring and ensure that it's PEP257-compliant
+```
+def average(values: Collection[float|int]) -> float:
+    """Compute the arithmetic average of a collection of values.
+
+    :param values: non-empty collection of numeric values to average
+    :returns: the population average of the values
+    :raises ValueError: if collection is empty or contains invalid values
+    """
+```
+
+## Code checking tools
+- Use [ruff](https://docs.astral.sh/ruff/) for code and PEP257-standard docstring checking
+- Use mypy for static type checking
 
 ## handling exceptions
 Always log exceptions in a log file. \
@@ -28,19 +44,4 @@ def Add_task(task):
         redirect user to login and comeback later
     # business logic
     return
-```
-## Code checking tools
-Use flake8 with flake8-docstrings for code checking \
-Use mypy for static type checking
-
-## Docstrings
-Use ISP's special sphinx style docstring
-```
-def average(values: Collection[float|int]) -> float:
-    """Compute the arithmetic average of a collection of values.
-
-    :param values: non-empty collection of numeric values to average
-    :returns: the population average of the values
-    :raises ValueError: if collection is empty or contains invalid values
-    """
 ```
