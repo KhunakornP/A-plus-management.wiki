@@ -15,3 +15,4 @@ Revised: 29 September 2024
 1. Written in Python
 1. Use the Django web framework
 1. Use [Bootstrap](https://getbootstrap.com/) as a front-end toolkit
+1. Application is portable, can run on Windows, MacOS, Linux
