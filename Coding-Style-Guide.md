@@ -2,9 +2,7 @@
 Use [Black coding style](https://black.readthedocs.io/en/stable/)
 
 ## Naming Convention
-- Use camelCase for function and method names
-- Use snake_case for local variables
-- Use ALL_CAPS for global variables
+Use PEP8 naming convention
 
 ## Docstrings
 Use ISP's special sphinx-style docstring and ensure that it's PEP257-compliant
@@ -23,8 +21,6 @@ Raise an exception when:
 - An invalid argument is used
 - An object does not exist
 - An Error occurs such as a ValueError
-
-
 ### Handling Exceptions
 Always log exceptions in a log file.
 Write some logic to redirect or handle the exception. Do not just return a message.
@@ -44,5 +40,5 @@ def Add_task(task):
 ```
 
 ## Code Checking Tools
-- Use [ruff](https://docs.astral.sh/ruff/) for code and PEP257-standard docstring checking
+- Use [ruff](https://docs.astral.sh/ruff/) for code and PEP257 docstring checking
 - Use mypy for static type checking
