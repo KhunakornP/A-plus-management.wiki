@@ -40,5 +40,5 @@ def Add_task(task):
 ```
 
 ## Code Checking Tools
-- Use [ruff](https://docs.astral.sh/ruff/) for code checking and formatting. Configuration file (ruff.toml) will be provided in the project's repository.
+- Use [Ruff](https://docs.astral.sh/ruff/) for code checking and formatting. Configuration file (ruff.toml) will be provided in the project's repository.
 - Use mypy for static type checking.
