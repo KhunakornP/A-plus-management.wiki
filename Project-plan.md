@@ -14,7 +14,7 @@ The code developed will follow the guideline as described in [[Coding Style Guid
 
 Each iteration starts on Monday and ends on Sunday. 
 
-- The deployable code for each iteration will be merged and added to the [main branch](https://github.com/KhunakornP/A-plus-management)
+- The workflow will follow [Github flow](https://docs.github.com/en/get-started/using-github/github-flow).
 - At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated. 
 - A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
 - Major work for the iteration is defined and recorded in the Iteration Plan.
