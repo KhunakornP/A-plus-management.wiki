@@ -9,6 +9,19 @@ At the start of an iteration, the team will have a meeting and discuss about the
 Additionally, brief 5-10 minutes daily meetings will be conducted around 8pm to report issues and progress.
 A retrospective of the iteration will also be conducted at the end of each iteration.
 
+## Workflow
+
+Each iteration starts on Monday and ends on Sunday. 
+
+- The deployable code for each iteration will be merged and added to the [main branch](https://github.com/KhunakornP/A-plus-management)
+- At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated. 
+- A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
+- Major work for the iteration is defined and recorded in the Iteration Plan.
+- The application design is reviewed and revised (if needed) for new features to be added. 
+- The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
+- Tasks are defined and written in the Project Backlog on Github.
+- Defects and other issues are recorded in a Github *Issue Tracker*.
+
 ## Technology and Tools
 - Github wiki for use as an Information hub
 - Github Project for backlog, task planning, and iteration task boards.
@@ -17,7 +30,8 @@ A retrospective of the iteration will also be conducted at the end of each itera
 
 ## Timeline
 |Iteration|Work and features|
-|:-------:|:---------------:|
+|:-------:|-----------------|
 |1|A domain diagram of the app is created and added to the wiki|
 ||App can display a task board which shows tasks|
-||Tasks can be created |
+||Tasks can be created by the user|
+
