@@ -8,6 +8,7 @@ Development will use an iterative process. Each iteration has a length of 1 week
 At the start of an iteration, the team will have a meeting and discuss about the work to be done in the iteration. \
 Additionally, brief 5-10 minutes daily meetings will be conducted around 8pm to report issues and progress. \
 A retrospective of the iteration will also be conducted at the end of each iteration.
+Code will follow the guideline as described in [[Coding Style Guide]]
 
 ## Workflow
 
