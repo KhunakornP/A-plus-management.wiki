@@ -1,9 +1,9 @@
-## Coding standard
+## Coding Standard
 Use [Black coding style](https://black.readthedocs.io/en/stable/)
 
-## Naming convention
-- Use camelCase for function and method names \
-- Use snake_case for local variables \
+## Naming Convention
+- Use camelCase for function and method names
+- Use snake_case for local variables
 - Use ALL_CAPS for global variables
 
 ## Docstrings
@@ -18,19 +18,16 @@ def average(values: Collection[float|int]) -> float:
     """
 ```
 
-## Code checking tools
-- Use [ruff](https://docs.astral.sh/ruff/) for code and PEP257-standard docstring checking
-- Use mypy for static type checking
-
-## handling exceptions
-Always log exceptions in a log file. \
-Write some logic to redirect or handle the exception. Do not just return a message.
-
 ## When to raise an exception
 Raise an exception when:
 - An invalid argument is used
 - An object does not exist
 - An Error occurs such as a ValueError
+
+
+### Handling Exceptions
+Always log exceptions in a log file.
+Write some logic to redirect or handle the exception. Do not just return a message.
 
 ## If statements
 In general try to check using guard clauses instead of multiple nested if statements
@@ -45,3 +42,7 @@ def Add_task(task):
     # business logic
     return
 ```
+
+## Code Checking Tools
+- Use [ruff](https://docs.astral.sh/ruff/) for code and PEP257-standard docstring checking
+- Use mypy for static type checking
