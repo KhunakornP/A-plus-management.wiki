@@ -2,7 +2,7 @@
 Use [Black coding style](https://black.readthedocs.io/en/stable/)
 
 ## Naming Convention
-Use PEP8 naming convention
+Use [PEP8 naming convention](https://peps.python.org/pep-0008/)
 
 ## Docstrings
 Use ISP's special sphinx-style docstring and ensure that it's PEP257-compliant
@@ -40,5 +40,5 @@ def Add_task(task):
 ```
 
 ## Code Checking Tools
-- Use [ruff](https://docs.astral.sh/ruff/) for code and PEP257 docstring checking
-- Use mypy for static type checking
+- Use [ruff](https://docs.astral.sh/ruff/) for code checking and formatting. Configuration file (ruff.toml) will be provided in the project's repository.
+- Use mypy for static type checking.
