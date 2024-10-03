@@ -34,6 +34,8 @@ Each iteration starts on Monday and ends on Sunday.
 |Iteration|Work and features|
 |:-------:|-----------------|
 |1|A domain diagram of the app is created and added to the wiki|
+||Use cases for Important features are created and added to the wiki|
+||Model classes based on the domain diagram are created|
 ||The app can display a task board which shows tasks|
 ||Tasks can be created by the user|
 
