@@ -1,20 +1,43 @@
-## How the student add tasks to the taskboard
-1. The student opens the task board page.
-1. The student clicks on the "new task" button.
-1. The student fills in information about the task, which are
+## How the user add tasks to the Taskboard
+1. The user opens the Taskboard page.
+1. The user clicks on the "new task" button.
+1. The user fills in information about the task, which are
     - Current Status
     - Task Group
     - Task Description (Optional)
-    - Materials (Optional)
+    - Link to Study Materials (Optional)
     - Start Date (Optional)
     - End Date
     - Time Estimate
-1. The student clicks on "save" button.
+1. The user clicks on "save" button.
 1. The data is saved to the database.
 
-## How the student update the tasks
-1. The student opens the task board page.
-1. The student clicks on the existing tasks
-1. The student modified the information about the task, which are specified above.
-1. The student clicks on "save" button.
+## How the user update the tasks
+1. The user opens the task board page.
+1. The user clicks on the existing tasks
+1. The user modified the information about the task, which are specified [above](#How-the-user-add-tasks-to-the-Taskboard).
+1. The user clicks on "save" button.
 1. The data is saved to the database.
+
+## How the user interacts with the Burndown Chart
+1. The user clicks on "Generate Burndown Chart".
+1. The user selects the task group.
+1. The Burndown Chart of a specific task group is shown to the user.
+1. The user can click the events.
+1. A straight line showing the event's end date is shown to the user.
+
+## How the user interacts with the Calendar page
+1. The user opens the Calendar page.
+1. The Calendar automatically highlights the current date.
+1. The tasks that are ongoing or due in that date is shown to the user.
+1. If the user selects clicks different date, repeat step 3.
+
+## How the user interacts with the A-Level Calculator
+1. The user opens the A-Level Calculator page.
+1. The user selects the University, Faculty and Major that he wants to calculate the score for.
+1. The user input his/her score data.
+1. The user clicks on "Calculate"
+1. The weighted score for that major is shown to the user.
+
+## Glossary
+User = An authenticated visitor.
