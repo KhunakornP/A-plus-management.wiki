@@ -7,7 +7,7 @@ As Github flow is a branch-based workflow, our team will follow these convention
 1. Alphanumeric Characters: Use only alphanumeric characters (a-z, 0–9) and hyphens(-).
 1. No Continuous Hyphens: Do not use continuous hyphens. For example, feature--new-login can be confusing and hard to read.
 1. No Trailing Hyphens: For example, feature-new-login- is not a good practice.
-1. Descriptive: The name should be descriptive and concise and reflect what the branch is for.
+1. Descriptive: The name should be descriptive, concise, and reflect what the branch is for.
 
 ## Branch prefixes
 We will use these prefixes for differentiating between the purpose of branches.
