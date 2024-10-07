@@ -1,7 +1,7 @@
 # Iteration 1 plans
 
 ## Goals
-The goal of the first iteration of A+ management is to create a basic web app that is capable of creating, updating, and display tasks \
+The goal of the first iteration of A+ management is to create a basic web app that is capable of creating, updating, and display tasks
 as well as provide a basic calendar where users can mark events and show task deadlines.
 
 ## Milestones
