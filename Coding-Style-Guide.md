@@ -47,3 +47,6 @@ Use collections.abc instead of typing
 - Use [Ruff](https://docs.astral.sh/ruff/) for code checking and formatting. Configuration file (ruff.toml) will be provided in the project's repository.
   - According to [Ruff documentation](https://docs.astral.sh/ruff/faq/#is-the-ruff-linter-compatible-with-black), Ruff can be use as a drop-in replacement for Black formatter
 - Use mypy for static type checking.
+
+## Branch naming convention
+See [Branch naming convention](../wiki/Branching%20guidelines)
