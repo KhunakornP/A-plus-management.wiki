@@ -38,4 +38,8 @@ Each iteration starts on Monday and ends on Sunday.
 ||Model classes based on the domain diagram are created|
 ||The app can display a task board which shows tasks|
 ||Tasks can be created by the user|
+||A calendar for the calendar page is created|
+||Tasks can be drag and drop into status boxes and their status is updated|
+||Events for the calendar can be created|
+||Multiple task boards can be created|
 
