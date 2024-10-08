@@ -20,6 +20,20 @@ We will use these prefixes for differentiating between the purpose of branches.
 | Release branch  | release/      |release/v.1.0.0|
 | Documentation branch| docs/   |docs/installation-guide|
 
+## Commit messages
+Commit styles are not strictly enforced but are encouraged.
+1. Use the imperative, present tense: "change" not "changed" nor "changes"
+1. Don't capitalize the first letter
+1.  dot (.) at the end
+
+### Examples 
+- change the form field in taskboard.html
+- add views for handling calendar events
+- update UI in base.html
+
 ## References
 https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534 \
-A good summary on branch naming conventions that our convention is derived from
+A good summary on branch naming conventions that our convention is derived from.
+
+https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13 \
+A summary on commit messages.
