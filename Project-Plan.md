@@ -15,6 +15,7 @@ The code developed will follow the guideline as described in [[Coding Style Guid
 Each iteration starts on Monday and ends on Sunday. 
 
 - The workflow will follow [Github flow](https://docs.github.com/en/get-started/using-github/github-flow).
+  - **Note that** branches will not be deleted after merging, this is for keeping proof of work.
 - At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated. 
 - A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
 - Major work for the iteration is defined and recorded in the Iteration Plan.
