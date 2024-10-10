@@ -24,7 +24,6 @@ We will use these prefixes for differentiating between the purpose of branches.
 Commit style for commit messages are not strictly enforced but is encouraged.
 1. Use the imperative, present tense: "change" not "changed" nor "changes"
 1. Don't capitalize the first letter
-1.  dot (.) at the end
 
 ### Examples 
 - change the form field in taskboard.html
