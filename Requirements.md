@@ -10,6 +10,7 @@ Revised: 29 September 2024
 5. A user should be able to view burndown charts of task groups or tasks in a task board.
 6. Tasks that has been added can be view from the Calendar page by clicking on a specific date.
 7. A user can calculate the university admission score from the A-Level Calculator page.
+8. Events can be created, edited, and viewed in the calendar page.
 
 ## Nonfunctional requirements
 1. Written in Python
