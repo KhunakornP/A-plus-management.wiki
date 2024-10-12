@@ -34,7 +34,7 @@ Each iteration starts on Monday and ends on Sunday.
 ## Timeline
 The timeline is updated as concrete feature and goals are agreed on during the iteration planning. \
 Refactoring and cleaning is done on Sunday (or sooner depending on the work completed).  \
-work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe subject to change.
+Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe subject to change.
 |Iteration|Work and features|
 |:-------:|-----------------|
 |1|A domain diagram of the app is created and added to the wiki|
