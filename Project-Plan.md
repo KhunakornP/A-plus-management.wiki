@@ -32,6 +32,9 @@ Each iteration starts on Monday and ends on Sunday.
 - Other technologies as outlined in [[Requirements]].
 
 ## Timeline
+The timeline is updated as concrete feature and goals are agreed on during the iteration planning. \
+Refactoring and cleaning are done as needed at the end of each iteration \
+work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe subject to change.
 |Iteration|Work and features|
 |:-------:|-----------------|
 |1|A domain diagram of the app is created and added to the wiki|
@@ -43,4 +46,21 @@ Each iteration starts on Monday and ends on Sunday.
 ||Tasks can be drag and drop into status boxes and their status is updated|
 ||Events for the calendar can be created|
 ||Multiple task boards can be created|
-
+||<--CURRENT ITERATION-->|
+|2|A summary for urgent work is shown on the calendar page|
+||Create a template page for the burndown chart|
+||Learn a graphing library to show graphs such as matplotlib, seaborn, chart.js.etc |
+||Implement user authentication|
+|3|Update the task model to include time estimates and grouping|
+||Implement the burndown chart|
+|4|Initialize the A level calendar app|
+||write basic views and html to display the calendar page|
+||write logic for calculating scores|
+|5|(hopefully mytcas stops nuking it's archives) scrape data from mytcas|
+||Manage scrapped data and store it in a database|
+||Create user templates for calculating scores using the data|
+|6|Implement first staged feature: google authentication|
+||Implement second staged feature: import work from Google Classroom|
+|7|Polish the code|
+||Participate in Bug Bounty|
+||Create a release candidate|
