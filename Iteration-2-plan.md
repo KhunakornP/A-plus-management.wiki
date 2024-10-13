@@ -14,7 +14,7 @@ The goal of the second iteration of A+ management is to integrate Google Authent
 1. Students on the task board page can view the burndown chart of tasks in the task board. 
 1. The calendar can display tasks on their end date.
 1. The calendar can display events and events that span multiple days are shown as a continuous box.
-1. Events can be created on the calendar page.
+1. Events can be created, edited and deleted on the calendar page.
 
 ## Acceptance criteria
 1. Students are only show their own data and data is not visible to other students.
