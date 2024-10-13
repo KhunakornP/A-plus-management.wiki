@@ -1,6 +1,6 @@
 ## What went right
 - Good timely progress on most features.
-- Good documentation for most things.
+- Good documentation for most documents.
 - Good feedback between team members.
 - The chosen code formatter (ruff) works surprisingly well.
 
