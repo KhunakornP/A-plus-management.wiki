@@ -51,7 +51,8 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Update models and associate them with User|
 ||Create a template page for the burndown chart|
 ||Learn a graphing library to show graphs such as matplotlib, seaborn, chart.js.etc |
-||Implement user authentication using Google |
+||Implement user authentication using Google Oauth|
+||Use django-allauth to integrate Google authentication to the application|
 ||Finish implementing the task board page's task update function|
 ||<--CURRENT ITERATION-->|
 |3|Update the task model to include time estimates and grouping|
@@ -62,7 +63,7 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 |5|(hopefully mytcas stops nuking it's archives) scrape data from mytcas|
 ||Manage scrapped data and store it in a database|
 ||Create user templates for calculating scores using the data|
-|6|Implement second staged feature: import work from Google Classroom|
+|6|Implement staged feature: import work from Google Classroom|
 ||Big refactoring of the code base|
 |7|Polish the code|
 ||Participate in Bug Bounty|
