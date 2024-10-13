@@ -19,6 +19,7 @@ We will use these prefixes for differentiating between the purpose of branches.
 | Hotfix branch  | hotfix/      |hotfix/broken-ui|
 | Release branch  | release/      |release/v.1.0.0|
 | Documentation branch| docs/   |docs/installation-guide|
+| Miscellaneous |None|initialize-default-files|
 
 ## Commit messages
 Commit style for commit messages are not strictly enforced but is encouraged.
