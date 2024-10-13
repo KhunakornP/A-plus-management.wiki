@@ -46,11 +46,12 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Tasks can be drag and drop into status boxes and their status is updated|
 ||Events for the calendar can be created|
 ||Multiple task boards can be created|
-||<--CURRENT ITERATION-->|
-|2|A summary for urgent work is shown on the calendar page|
+|2|rework and finish the calendar page|
 ||Create a template page for the burndown chart|
 ||Learn a graphing library to show graphs such as matplotlib, seaborn, chart.js.etc |
-||Implement user authentication|
+||Implement user authentication using Google |
+||Finish implementing the task board page's task update function|
+||<--CURRENT ITERATION-->|
 |3|Update the task model to include time estimates and grouping|
 ||Implement the burndown chart|
 |4|Initialize the A level calendar app|
