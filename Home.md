@@ -18,7 +18,7 @@ Important project documents include:
 - [Vision and Scope](https://docs.google.com/document/d/1dF4vuczu4ScfzNugyfzRbUvvPvsjX7UliFN84IpAeXo/edit?usp=sharing) document
 - [[Iteration Plan]] for each iteration
 - [Summary](../wiki/Retrospective) of Retrospectives
-- Software [design documents](../wiki/Design%20documents)
+- [design documents](../wiki/Design%20documents)
 - [Style guide](../wiki/Coding%20Style%20Guide) for practices used during development
 - [[User stories]]
 - [[Use cases]]
