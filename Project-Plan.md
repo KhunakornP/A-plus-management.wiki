@@ -47,6 +47,8 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Events for the calendar can be created|
 ||Multiple task boards can be created|
 |2|rework and finish the calendar page|
+||Write down more user stories in the wiki and google docs|
+||Update models and associate them with User|
 ||Create a template page for the burndown chart|
 ||Learn a graphing library to show graphs such as matplotlib, seaborn, chart.js.etc |
 ||Implement user authentication using Google |
