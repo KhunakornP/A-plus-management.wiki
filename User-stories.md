@@ -1,4 +1,4 @@
-Revised: 10 October 2024
+Revised: 13 October 2024
 |User story|Acceptance criteria|
 |:-|:-|
 |As a student, I want to be able to create tasks. So that I can track work that needs to be done.|<ul><li>Given the student fills out the task form an appropriate task is created on the task board. When the user switches back to the task board, the task still remains.</li><li>The student should be able to modify and update the task details whenever they want.</li></ul>|
