@@ -62,8 +62,8 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 |5|(hopefully mytcas stops nuking it's archives) scrape data from mytcas|
 ||Manage scrapped data and store it in a database|
 ||Create user templates for calculating scores using the data|
-|6|Implement first staged feature: google authentication|
-||Implement second staged feature: import work from Google Classroom|
+|6|Implement second staged feature: import work from Google Classroom|
+||Big refactoring of the code base|
 |7|Polish the code|
 ||Participate in Bug Bounty|
 ||Create a release candidate|
