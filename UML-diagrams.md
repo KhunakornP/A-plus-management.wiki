@@ -17,5 +17,5 @@ Tasks belong to a Task board. Each task board can have many tasks but each task 
 <h4>Iteration 1 class diagram</h4>
 <img src=https://github.com/user-attachments/assets/7541c259-7007-49c1-96fb-0463262d863e width="850"><br>
 Tasks belong to a Task board. Each task board can have many tasks but each task belongs to only 1 task board.<br>
-The Calendar aggregates all tasks and displays them by their end date. The Calendar can also have many events. There is only 1 calendar.
+The Calendar aggregates all tasks and displays them by their end date. The Calendar can also have many events. There is only 1 Calendar.
 
