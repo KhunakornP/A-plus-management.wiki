@@ -9,7 +9,7 @@ The goal of the second iteration of A+ management is to integrate Google Authent
 1. The calendar can display tasks, events and events can be handled on the calendar page.
 
 ## Features
-1. Users can log in using their Google accounts.
+1. Users can authenticate themselves using their Google accounts.
 1. When a User log in and views the application they are shown tasks and events related to the user.
 1. Students on the task board page can view the burndown chart of tasks in the task board. 
 1. The calendar can display tasks on their end date.
