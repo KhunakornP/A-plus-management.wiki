@@ -29,6 +29,7 @@ Each iteration starts on Monday and ends on Sunday.
 - Github Project for backlog, task planning, and iteration task boards.
 - Discord for communicating and conducting retrospectives.
 - PyCharm and VS Code IDE for coding.
+- Github Actions for code testing and code quality assurance.
 - Other technologies as outlined in [[Requirements]].
 
 ## Timeline
