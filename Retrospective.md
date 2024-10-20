@@ -9,5 +9,5 @@ This page contains links to all retrospectives created during the iterative deve
 
 [[Iteration 4 retrospective]]
 
-more plans will be added in the future
+more retrospectives will be added in the future
 
