@@ -65,7 +65,7 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 |4|Initialize the A level calendar app|
 ||write basic views and html to display the calendar page|
 ||write logic for calculating scores|
-|5|(hopefully mytcas stops nuking it's archives) scrape data from mytcas|
+|5|scrape data from mytcas|
 ||Manage scrapped data and store it in a database|
 ||Create user templates for calculating scores using the data|
 |6|Implement staged feature: import work from Google Classroom|
