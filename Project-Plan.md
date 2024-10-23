@@ -58,7 +58,7 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 |3|Update the task model to include time estimates and grouping|
 ||Implement the burndown chart|
 ||Make task board dynamically update task status without refreshing the page|
-|Add event creation to the calendar page|
+||Add event creation to the calendar page|
 ||Rework the back end to use Django REST API|
 ||Make Authenticated users only be shown data related to them|
 ||<--CURRENT ITERATION-->|
