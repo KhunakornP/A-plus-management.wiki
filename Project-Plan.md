@@ -55,9 +55,13 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Implement user authentication using Google Oauth|
 ||Use django-allauth to integrate Google authentication to the application|
 ||Finish implementing the task board page's task update function|
-||<--CURRENT ITERATION-->|
 |3|Update the task model to include time estimates and grouping|
 ||Implement the burndown chart|
+||Make task board dynamically update task status without refreshing the page|
+|Add event creation to the calendar page|
+||Rework the back end to use Django REST API|
+||Make Authenticated users only be shown data related to them|
+||<--CURRENT ITERATION-->|
 |4|Initialize the A level calendar app|
 ||write basic views and html to display the calendar page|
 ||write logic for calculating scores|
