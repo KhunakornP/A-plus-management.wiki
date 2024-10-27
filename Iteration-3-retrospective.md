@@ -17,6 +17,6 @@ More consistent work throughout the week will help the team gauge if the work wi
 -- Khunakorn
 
 ## What will we do differently for the next iteration
-Pair programing to help the team be on the same pace.
+Pair programming to help the team be on the same pace.
 Create a team charter.
 Create draft pull request early so that the team has an idea of what each member is working on.
