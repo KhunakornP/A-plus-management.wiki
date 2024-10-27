@@ -50,3 +50,6 @@ Use collections.abc instead of typing
 
 ## Branch naming convention
 See [Branch naming convention](../wiki/Branching%20guidelines)
+
+## Team Charter
+See [[Team Charter]]
