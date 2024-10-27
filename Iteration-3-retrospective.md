@@ -1,20 +1,20 @@
 ## What went right
-The migration to REST API went well and is fully complete.
--- Rattapoom
+The migration to REST API went well and is fully complete.<br>
+-- Rattapoom<br>
 Our progress is almost fully caught up with the project plan.
--- Phasin
+<br>-- Phasin
 
 ## What improved since last iteration?
 More prototyping helped the work be finished faster and help understand new technologies. 
--- Khunakorn
+<br>-- Khunakorn
 
 ## What could be improved
 Some people are struggling to learn new technologies ("technical debt").
--- Rattapoom
+<br>-- Rattapoom<br>
 Better working schedules.
--- Phasin
+<br>-- Phasin<br>
 More consistent work throughout the week will help the team gauge if the work will be on time
--- Khunakorn
+<br>-- Khunakorn
 
 ## What will we do differently for the next iteration
 Pair programming to help the team be on the same pace.
