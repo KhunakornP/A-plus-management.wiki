@@ -8,7 +8,7 @@ As well as continue work on the burndown chart page. Add Linting and update the 
 1. all used xlsx data from the mytcas website is stored in the database.
 1. A basic template for the calculator page is created.
 1. At least 5 more test cases for JS is created.
-1. A CI for linting JS is created as well as a Style guide
+1. A CI for linting JS is created as well as a Style guide for JS.
 
 ## Features
 1. The calculator can be viewed and display appropriate fields.
