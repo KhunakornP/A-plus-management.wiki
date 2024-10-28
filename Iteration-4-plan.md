@@ -14,7 +14,7 @@ As well as continue work on the burndown chart page. Add Linting and update the 
 ## Features
 1. The calculator can be viewed and display appropriate fields.
 1. The calculator can calculate scores when the user manually input score weights.
-1. The calculator can select University and Major (But does nothing with this information yet).
+1. The calculator can select University and Major for data analysis (But does nothing with this information yet).
 1. When a User creates an invalid task, event, or taskboard they are notified with a message.
 1. The burndown chart can toggle event start dates.
 1. The burndown chart can calculate the needed velocity in order to finish on a given deadline/event.
