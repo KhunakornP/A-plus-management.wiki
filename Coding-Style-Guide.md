@@ -1,3 +1,4 @@
+# Python
 ## Coding Style
 Use [Black coding style](https://black.readthedocs.io/en/stable/)
 
@@ -48,8 +49,104 @@ Use collections.abc instead of typing
   - According to [Ruff documentation](https://docs.astral.sh/ruff/faq/#is-the-ruff-linter-compatible-with-black), Ruff can be use as a drop-in replacement for Black formatter
 - Use mypy for static type checking.
 
-## Branch naming convention
+# JavaScript
+### Naming conventions
+- Use Camel case in Variable and Function declaration.
+  ``` js
+  const myVariable = 0;
+
+  function myFunction() {
+    // do something
+  }
+  ```
+- Use Pascal case in Class name declaration.
+  ``` js
+  class MyClass {
+    constructor(parameter){
+      this.parameter = parameter;
+    }
+  }
+  ```
+
+
+### Variable declarations
+Use `let` and `const` keywords, not `var`.
+
+### Conditional statements
+If the `if` statement ends with a `return`, **DO NOT** add an `else` statement.
+``` js
+if (myVariable > 0) {
+  return 'positive';
+return 'non-positive';
+}
+```
+Format for conditional statements :
+``` js
+if (condition) {
+  // do something
+} else {
+  // do something
+}
+```
+
+### String
+Use single quotes for string literals. Don't overuse template literals. If there are no substitutions, **USE** normal string literals.
+``` js
+// correct
+const hugeNumber = 100000001;
+const myString = 'Hello world';
+console.log(`number equal to ${hugeNumber}`);
+```
+``` js
+// wrong
+const myString = "Hello world";
+console.log(`number equal to 100000001`); // use string literals instead
+```
+
+### Description
+Description is not needed but if you want to write one, use JSDoc.
+``` js
+/**
+ * Calculates the sum of two numbers.
+ * @param {number} a The first number.
+ * @param {number} b The second number.
+ * @returns {number} The sum of the two numbers.
+ */
+function add(a, b) {
+    return a + b;
+}
+```
+more information can be found [here](https://jsdoc.app/)
+
+### Equality Operator
+Use strict equality ( `===` ) and strict inequality ( `!==` ) instead of normal equality ( `==` ) and inequality ( `!=` ).
+
+### Code Checking and Formatting Tools
+Use Prettier for code formatting, and ESLint for code checking.
+- Check whether files required formatting.
+
+  ```
+  npx prettier . --check
+  ```
+- Format all files.
+
+  ```
+  npx prettier . --write
+  ```
+- Lint all files.
+
+  ```
+  npx eslint .
+  ```
+
+- Lint and fix all issues that are automatically fixable.
+
+  ```
+  npx eslint . --fix
+  ```
+
+# Branch naming convention
 See [Branch naming convention](../wiki/Branching%20guidelines)
 
-## Team Charter
+# Team Charter
 See [[Team Charter]]
