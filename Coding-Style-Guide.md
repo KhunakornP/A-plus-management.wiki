@@ -1,11 +1,9 @@
-# Python
-## Coding Style
+## Python
+### Coding Style
 Use [Black coding style](https://black.readthedocs.io/en/stable/)
 
-## Coding Rules
 ### Naming Convention
 Use [PEP8 naming convention](https://peps.python.org/pep-0008/)
-
 
 ### When to raise an exception
 Raise an exception when:
@@ -44,12 +42,12 @@ def average(values: Collection[float|int]) -> float:
 ### Type hints
 Use collections.abc instead of typing
 
-## Code Checking and Formatting Tools
+### Code Checking and Formatting Tools
 - Use [Ruff](https://docs.astral.sh/ruff/) for code checking and formatting. Configuration file (ruff.toml) will be provided in the project's repository.
   - According to [Ruff documentation](https://docs.astral.sh/ruff/faq/#is-the-ruff-linter-compatible-with-black), Ruff can be use as a drop-in replacement for Black formatter
 - Use mypy for static type checking.
 
-# JavaScript
+## JavaScript
 ### Naming conventions
 - Use Camel case in Variable and Function declaration.
   ``` js
@@ -145,8 +143,8 @@ Use Prettier for code formatting, and ESLint for code checking.
   npx eslint . --fix
   ```
 
-# Branch naming convention
+## Branch naming convention
 See [Branch naming convention](../wiki/Branching%20guidelines)
 
-# Team Charter
+## Team Charter
 See [[Team Charter]]
