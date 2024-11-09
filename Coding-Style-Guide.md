@@ -57,6 +57,10 @@ Use collections.abc instead of typing
     // do something
   }
   ```
+- Use all UPPERCASE for CONSTANT (variable with fixed value, not every variable declared with const).
+  ``` js
+  const SCORE_WEIGHT = 0.60;
+  ```
 - Use Pascal case in Class name declaration.
   ``` js
   class MyClass {
