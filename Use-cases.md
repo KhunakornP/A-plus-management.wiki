@@ -39,6 +39,12 @@
 1. The user clicks on "Calculate"
 1. The weighted score for that major is shown to the user.
 1. (optional) If the major has alternative criteria such as interchangeable exams, the user may freely switch between criterions
+
+## How a Parent uses the Dashboard page.
+1. The parent opens the Dashboard
+1. The parent see's all children that has the user as the designated parent
+1. If the parent clicks taskboards on the child's card they are shown all of that child's taskboards
+1. If the parent chooses burndown charts they are shown a list of all of that child's burndown charts and a short summary of the chart
  
 ## Glossary
 User = An authenticated visitor.
