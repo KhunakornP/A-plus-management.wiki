@@ -20,3 +20,6 @@ The goal of the fifth iteration of A+ management is to finish up the calculator 
 1. The calculator correctly computes the total score from the given score weights
 1. The parent can view all related material from their children
 1. The calculator saves the most recent information from the user
+1. The burndown chart only shows relevant history for the month
+1. The burndown chart has defaults for when data is empty
+1. The burndown chart correctly calculates the needed velocity for a deadline or event
