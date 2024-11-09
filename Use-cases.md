@@ -38,7 +38,7 @@
 1. The user input his/her score data.
 1. The user clicks on "Calculate"
 1. The weighted score for that major is shown to the user.
-1. (optional:) If the major has alternative criteria such as interchangeable exams, the user may freely switch between criterions
- e 
+1. (optional) If the major has alternative criteria such as interchangeable exams, the user may freely switch between criterions
+ 
 ## Glossary
 User = An authenticated visitor.
