@@ -61,13 +61,16 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Add event creation to the calendar page|
 ||Rework the back end to use Django REST API|
 ||Make Authenticated users only be shown data related to them|
-||<--CURRENT ITERATION-->|
 |4|Initialize the A level calendar app|
-||write basic views and html to display the calendar page|
-||write logic for calculating scores|
-|5|scrape data from mytcas|
+||Write basic views and html to display the calendar page|
+||Write validation for user inputs|
+|5|Scrape data from mytcas|
+||Write logic for calculating scores|
 ||Manage scrapped data and store it in a database|
+||Create a dashboard for parents to view their children's work|
+||Create an account setup page for users to choose their role|
 ||Create user templates for calculating scores using the data|
+||<--CURRENT ITERATION-->|
 |6|Implement staged feature: import work from Google Classroom|
 ||Big refactoring of the code base|
 |7|Polish the code|
