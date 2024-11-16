@@ -70,9 +70,12 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Create a dashboard for parents to view their children's work|
 ||Create an account setup page for users to choose their role|
 ||Create user templates for calculating scores using the data|
-||<--CURRENT ITERATION-->|
-|6|Implement staged feature: import work from Google Classroom|
+|6|Finish implementing logic for calculating user scores|
+||Rework the burndown chart have other views such as week and month view|
+||Implement profile page|
+||Finish the parent dashboard page|
 ||Big refactoring of the code base|
+||<--CURRENT ITERATION-->|
 |7|Polish the code|
 ||Participate in Bug Bounty|
 ||Create a release candidate|
