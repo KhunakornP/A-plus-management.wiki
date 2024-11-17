@@ -1,7 +1,7 @@
 # Iteration 6 plans
 
 ## Goals
-The goal of the fifth iteration of A+ management is to finish up the calculator's calculation logic and database. Another major goal is to finish the dashboard as well as the user profile page.
+The goal of the sixth iteration of A+ management is to finish up the calculator's calculation logic and database. Another major goal is to finish the dashboard as well as the user profile page.
 
 ## Milestones
 1. The calculator can calculate scores for a selected major
