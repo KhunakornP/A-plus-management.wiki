@@ -11,7 +11,7 @@ More balanced work load since last iteration.<br>
 ## What could be improved
 Some features had dependencies on other member's work which lead to unnecessary waiting.<br>
 -- Khunakorn<br>
-We missed refactoring sunday.
+We missed refactoring sunday.<br>
 -- Khunakorn<br>
 
 ## What will we do differently for the next iteration
