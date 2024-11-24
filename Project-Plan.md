@@ -75,7 +75,8 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Implement profile page|
 ||Finish the parent dashboard page|
 ||Big refactoring of the code base|
-||<--CURRENT ITERATION-->|
+||Deploy the site|
 |7|Polish the code|
 ||Participate in Bug Bounty|
-||Create a release candidate|
+||Fix reported issues|
+||<--CURRENT ITERATION-->|
