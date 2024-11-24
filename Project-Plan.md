@@ -77,6 +77,10 @@ Work and features beyond <--CURRENT ITERATION--> are rough outlines and maybe su
 ||Big refactoring of the code base|
 ||Deploy the site|
 |7|Polish the code|
-||Participate in Bug Bounty|
+||Deploy the site|
+|8||
+||Participate in bug bounty|
 ||Fix reported issues|
 ||<--CURRENT ITERATION-->|
+|future...||
+||Fix reported issues|
