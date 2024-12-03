@@ -12,7 +12,7 @@ This wiki serves to inform users about:
 
 This wiki contains project documents for all things related to A+ management
 
-Important project documents include:
+List of project documents:
 - [[Project Plan]]
 - [[Requirements]]
 - [Vision and Scope](https://docs.google.com/document/d/1dF4vuczu4ScfzNugyfzRbUvvPvsjX7UliFN84IpAeXo/edit?usp=sharing) document
