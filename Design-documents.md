@@ -1,4 +1,4 @@
 Design documents for A+ management
 
 - [[User stories]]
-- [[UML diagrams]]
+- [[Domain UML diagrams]]
