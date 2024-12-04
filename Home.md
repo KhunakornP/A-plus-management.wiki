@@ -24,5 +24,6 @@ List of project documents:
 - [[Use cases]]
 
 Presentation slides:
+Slides require a KU affiliated Google account to view.
 - [Interim Demo](https://docs.google.com/presentation/d/12kn_cKqx8QdDaRpRruNg-kYUdyiDGTGbnysvymPqpso/edit?usp=sharing)
 - [Final Presentation](https://docs.google.com/presentation/d/1oDExPLeGM-yYD7bTU9l--A_2dwheqhDeWrts5X0Xq5g/edit?usp=sharing)
