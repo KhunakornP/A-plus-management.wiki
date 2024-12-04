@@ -8,6 +8,7 @@
 - [[Branching guidelines]]
 - [[Team Charter]]
 - [[User stories]]
+- [[Use cases]]
 
 ## [Iteration plans]((../wiki/Iteration%20plan))
 - [[Iteration 1 plan]] 
