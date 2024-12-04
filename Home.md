@@ -22,3 +22,7 @@ List of project documents:
 - [Style guide](../wiki/Coding%20Style%20Guide) for practices used during development
 - [[User stories]]
 - [[Use cases]]
+
+Presentation slides:
+- [Interim Demo](https://docs.google.com/presentation/d/12kn_cKqx8QdDaRpRruNg-kYUdyiDGTGbnysvymPqpso/edit?usp=sharing)
+- [Final Presentation](https://docs.google.com/presentation/d/1oDExPLeGM-yYD7bTU9l--A_2dwheqhDeWrts5X0Xq5g/edit?usp=sharing)
