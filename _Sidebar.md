@@ -6,6 +6,8 @@
 - [Vision and Scope](https://docs.google.com/document/d/1dF4vuczu4ScfzNugyfzRbUvvPvsjX7UliFN84IpAeXo/edit?usp=sharing)
 - [Style guide](../wiki/Coding%20Style%20Guide)
 - [[Branching guidelines]]
+- [[Team Charter]]
+- [[User stories]]
 
 ## [Iteration plans]((../wiki/Iteration%20plan))
 - [[Iteration 1 plan]] 
