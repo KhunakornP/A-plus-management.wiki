@@ -10,7 +10,7 @@
 - [[User stories]]
 - [[Use cases]]
 
-## [Iteration plans]((../wiki/Iteration%20plan))
+## [Iteration plans](../wiki/Iteration%20plan)
 - [[Iteration 1 plan]] 
 - [[Iteration 2 plan]]
 - [[Iteration 3 plan]] 
